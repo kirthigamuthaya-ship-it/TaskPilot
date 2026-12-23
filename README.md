@@ -70,15 +70,23 @@ npm install
 
 ### 4. Configure Environment Variables
 
-Create a `.env` file:
 
-```env
-PORT=5000
-MONGO_URI=mongodb://127.0.0.1:27017/TaskManagementDB
 ```
 
 ### 5. Start the Server
+### 4. Configure Environment Variables
 
+Create a `.env` file in the project folder.
+
+Add the following details:
+
+PORT=5000
+
+mongodb+srv://kirthigamuthaya_db_user:<db_password>@cluster0.ou7fqtt.mongodb.net/
+
+Replace the placeholders with your MongoDB Atlas credentials.
+
+Note: Never upload your actual `.env` file or database password to GitHub.
 ```bash
 npm run dev
 ```
